@@ -1,0 +1,79 @@
+:root {
+  font-family: Georgia, "Times New Roman", serif;
+
+  --color-primary: #d4af37;
+  --color-accent: #d4af37;
+  --color-secondary: #e8ca76;
+
+  --color-background: #080f20;
+  --color-surface: #14243b;
+  --color-text: #f3e5c3;
+  --color-muted: #b7b6ad;
+  --color-border: #776238;
+
+  --color-success: #8bc6a0;
+  --color-danger: #f2a0a0;
+  --color-pending: #e4aa65;
+
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.4);
+  --radius-card: 12px;
+  --radius-button: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  background-image:
+    radial-gradient(ellipse at top, #23354f, transparent 65%),
+    radial-gradient(circle, #d4af3760 1px, transparent 1px);
+  background-size: 100% 100%, 73px 73px;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: background-color 0.2s,
+    box-shadow 0.2s, transform 0.2s;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+a {
+  color: var(--color-secondary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition: none;
+  }
+}
